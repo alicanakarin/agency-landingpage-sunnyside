@@ -1,0 +1,93 @@
+@layer base {
+  :root {
+    --clr-red: hsl(7, 99%, 70%);
+    --clr-yellow: hsl(51, 100%, 49%);
+    --clr-dark-green: hsl(167, 40%, 24%);
+    --clr-blue: hsl(198, 62%, 26%);
+    --clr-green: hsl(167, 37%, 55%);
+
+    --clr-white: hsl(0, 0%, 100%);
+    --clr-grey100: hsl(210, 4%, 67%);
+    --clr-grey200: hsl(232, 10%, 55%);
+    --clr-grey300: hsl(213, 9%, 39%);
+    --clr-grey400: hsl(212, 27%, 19%);
+
+    --ff-barlow: "Barlow", system-ui, sans-serif;
+    --ff-fraunces: "Fraunces", serif;
+  }
+
+  /* 1. Use a more-intuitive box-sizing model */
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  /* 2. Remove default margin */
+  * {
+    margin: 0;
+  }
+
+  /* 3. Enable keyword animations */
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      interpolate-size: allow-keywords;
+      scroll-behavior: smooth;
+    }
+  }
+
+  body {
+    /* 4. Add accessible line-height */
+    line-height: 1.5;
+    font-size: 18px;
+    /* 5. Improve text rendering */
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* 6. Improve media defaults */
+  img,
+  picture,
+  video,
+  canvas,
+  svg {
+    display: block;
+    max-width: 100%;
+  }
+
+  /* 7. Inherit fonts for form controls */
+  input,
+  button,
+  textarea,
+  select {
+    font: inherit;
+  }
+
+  /* 8. Avoid text overflows */
+  p,
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    overflow-wrap: break-word;
+  }
+
+  /* 9. Improve line wrapping */
+  p {
+    text-wrap: pretty;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    text-wrap: balance;
+  }
+  a {
+    display: inline;
+    text-decoration: none;
+    color: inherit;
+  }
+}

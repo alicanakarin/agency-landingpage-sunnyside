@@ -1,0 +1,45 @@
+@layer components {
+  .footer {
+    background-color: var(--clr-green);
+    justify-items: center;
+    padding: 4rem 2rem;
+  }
+  .footer-logo {
+    margin-bottom: 3rem;
+    width: 170px;
+    filter: brightness(0) saturate(100%) invert(21%) sepia(18%) saturate(1642%) hue-rotate(122deg) brightness(95%) contrast(90%);
+  }
+  .footer-navbar {
+    list-style: none;
+    display: flex;
+    gap: 5rem;
+    justify-content: center;
+    margin-bottom: 5rem;
+  }
+  .footer-nav-item {
+    font-family: var(--ff-barlow);
+    font-weight: 700;
+    font-size: 18px;
+    color: var(--clr-dark-green);
+    transition: color 0.3s ease;
+
+    &:hover {
+      color: var(--clr-white);
+      cursor: pointer;
+    }
+  }
+  .footer-social-icons {
+    display: flex;
+    gap: 1.8rem;
+    justify-content: center;
+  }
+  .footer-social-icons i {
+    color: var(--clr-dark-green);
+    font-size: 24px;
+    transition: color 0.3s ease;
+  }
+
+  .footer-social-icons i:hover {
+    color: var(--clr-white);
+  }
+}

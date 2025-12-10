@@ -1,0 +1,93 @@
+@layer components {
+  .hero {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+
+    & .box-type1 {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 14rem;
+      gap: 0.8rem;
+      & .box-type1-title {
+        font-size: 2.5rem;
+        font-family: var(--ff-fraunces);
+        font-weight: 900;
+        color: var(--clr-grey400);
+        margin-bottom: 2rem;
+        line-height: 1.2;
+      }
+      & .box-type1-desc {
+        font-family: var(--ff-barlow);
+        font-weight: 500;
+        font-size: 20px;
+        margin-bottom: 1rem;
+        color: var(--clr-grey200);
+      }
+
+      & .learn-more {
+        font-family: var(--ff-fraunces);
+        font-weight: 700;
+        align-self: flex-start;
+        color: var(--clr-grey400);
+        text-transform: uppercase;
+        padding: 30px 8px 0px 8px;
+        text-decoration: none;
+        box-shadow: 0 -8px 0 0 rgba(250, 212, 0, 0.3) inset;
+        transition: box-shadow 0.3s ease;
+        &:hover {
+          box-shadow: 0 -8px 0 0 rgba(250, 212, 0, 0.674) inset;
+        }
+      }
+    }
+
+    .box-type2 {
+      min-height: 800px;
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+    }
+
+    .box-type3 {
+      padding: 16rem;
+      min-height: 800px;
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      align-items: center;
+      text-align: center;
+      padding-bottom: 5rem;
+
+      & .box-type3-title {
+        font-family: var(--ff-fraunces);
+        color: var(--clr-dark-green);
+        font-weight: 900;
+        font-size: 2.5rem;
+        margin-bottom: 2rem;
+      }
+
+      & .box-type3-desc {
+        font-family: var(--ff-barlow);
+        color: var(--clr-grey300);
+        font-weight: 500;
+        font-size: 20px;
+      }
+    }
+  }
+  .box2 {
+    background-image: url(../images/desktop/image-transform.jpg);
+  }
+  .box3 {
+    background-image: url(../images/desktop/image-stand-out.jpg);
+  }
+  .box5 {
+    background-image: url(../images/desktop/image-graphic-design.jpg);
+  }
+  .box6 {
+    background-image: url(../images/desktop/image-photography.jpg);
+  }
+}

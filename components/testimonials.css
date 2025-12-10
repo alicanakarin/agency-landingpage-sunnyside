@@ -1,0 +1,60 @@
+@layer components {
+  .testimonials {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    & .testimonials-title {
+      font-family: var(--ff-fraunces);
+      color: var(--clr-grey100);
+      font-weight: 900;
+      font-size: 24px;
+      letter-spacing: 6px;
+      text-align: center;
+      margin: 200px 0px 100px 0px;
+      text-transform: uppercase;
+    }
+    .testimonials-cards-wrapper {
+      display: flex;
+      flex-direction: row;
+      gap: 40px;
+      margin: 0px 350px 200px 350px;
+    }
+    .card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .testimonials-profile {
+      margin-bottom: 30px;
+    }
+    .testimonials-image {
+      border-radius: 50%;
+      width: 70px;
+      height: auto;
+    }
+    .testimonials-desc {
+      font-family: var(--ff-barlow);
+      color: var(--clr-grey300);
+      font-size: 18px;
+      line-height: 1.5;
+      font-weight: 500;
+      margin-top: 30px;
+      margin-bottom: 50px;
+    }
+    .testimonials-name {
+      font-family: var(--ff-fraunces);
+      color: var(--clr-grey400);
+      font-size: 20px;
+      font-weight: 900;
+      margin-bottom: 8px;
+    }
+    .testimonials-position {
+      font-family: var(--ff-barlow);
+      color: var(--clr-grey100);
+      font-size: 15px;
+      font-weight: 500;
+    }
+  }
+}
